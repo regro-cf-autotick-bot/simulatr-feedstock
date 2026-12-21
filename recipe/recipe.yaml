@@ -32,6 +32,7 @@ requirements:
     - fastapi
     - gtk3
     - gymnasium
+    - h5py
     - msgpack-python
     - numpy
     - pandas
@@ -39,7 +40,11 @@ requirements:
     - pydantic
     - pydantic-settings
     - pyzmq
+    - rasterio
     - requests
+    - scipy
+    - timezonefinder
+    - yggdrasil-python-rapidjson
 
 tests:
   - python:

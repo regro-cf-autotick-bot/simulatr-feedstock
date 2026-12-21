@@ -29,10 +29,12 @@ requirements:
   run:
     - python >=${{ python_min }}
     - dotnet >=10.0.0,<11.0.0
+    - earthaccess
     - fastapi
     - gtk3
     - gymnasium
     - h5py
+    - matplotlib
     - msgpack-python
     - numpy
     - pandas
